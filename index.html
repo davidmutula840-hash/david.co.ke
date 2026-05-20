@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>David Mutula W. — Dadris Designers</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo" onclick="showPage('home')">DADRIS<span>.</span></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a onclick="showPage('home')" class="active" data-page="home">Home</a></li>
+    <li><a onclick="showPage('about')" data-page="about">About</a></li>
+    <li><a onclick="showPage('services')" data-page="services">Services</a></li>
+    <li><a onclick="showPage('portfolio')" data-page="portfolio">Portfolio</a></li>
+    <li><a onclick="showPage('contact')" data-page="contact">Contact</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ==================== HOME ==================== -->
+<div id="home" class="page active">
+  <section class="home-hero">
+    <div class="hero-text">
+      <p class="hero-eyebrow">Welcome to my portfolio</p>
+      <h1 class="hero-name">DAVID<br>MUTULA<br><span>W.</span></h1>
+      <p class="hero-role">Graphic Designer · Front-End Developer · Photo Editor</p>
+      <p class="hero-desc">
+        Founder & Creative Director at <strong style="color:var(--orange)">Dadris Designers</strong> — a remote creative agency delivering bold visual identities, stunning web experiences, and compelling designs that make brands unforgettable.
+      </p>
+      <div class="hero-btns">
+        <button class="btn btn-primary" onclick="showPage('portfolio')">View My Work</button>
+        <button class="btn btn-outline" onclick="showPage('contact')">Hire Me</button>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-img-frame">
+        <img src="images/profile.jpg" alt="David Mutula W.">
+        <div class="hero-badge">2.5+<br>YEARS<br>XP</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-strip">
+    <div class="stat-item"><div class="stat-num">50+</div><div class="stat-label">Projects Completed</div></div>
+    <div class="stat-item"><div class="stat-num">2.5</div><div class="stat-label">Years Experience</div></div>
+    <div class="stat-item"><div class="stat-num">30+</div><div class="stat-label">Happy Clients</div></div>
+    <div class="stat-item"><div class="stat-num">4</div><div class="stat-label">Design Disciplines</div></div>
+  </div>
+
+  <section class="home-quicknav">
+    <p class="section-label">Navigate</p>
+    <h2 class="section-title">Explore My<br>Creative Universe</h2>
+    <div class="quicknav-grid">
+      <div class="qcard" onclick="showPage('about')">
+        <span class="qcard-icon">👤</span>
+        <div class="qcard-title">About Me</div>
+        <div class="qcard-desc">Learn my story, skills, education and the journey behind Dadris Designers.</div>
+      </div>
+      <div class="qcard" onclick="showPage('services')">
+        <span class="qcard-icon">⚡</span>
+        <div class="qcard-title">Services</div>
+        <div class="qcard-desc">From brand identity to web development — explore what I offer.</div>
+      </div>
+      <div class="qcard" onclick="showPage('portfolio')">
+        <span class="qcard-icon">🎨</span>
+        <div class="qcard-title">Portfolio</div>
+        <div class="qcard-desc">Browse my curated work: banners, posters, logos, mockups and more.</div>
+      </div>
+      <div class="qcard" onclick="showPage('contact')">
+        <span class="qcard-icon">✉️</span>
+        <div class="qcard-title">Contact</div>
+        <div class="qcard-desc">Have a project in mind? Let's talk and bring your vision to life.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">DADRIS<span>.</span></div>
+      <div class="footer-links">
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('about')">About</a>
+        <a onclick="showPage('services')">Services</a>
+        <a onclick="showPage('portfolio')">Portfolio</a>
+        <a onclick="showPage('contact')">Contact</a>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 David Mutula W. · Dadris Designers · All rights reserved.</div>
+  </footer>
+</div>
+
+<!-- ==================== ABOUT ==================== -->
+<div id="about" class="page">
+  <section class="about-hero">
+    <div class="about-img-wrap">
+      <div class="about-img-outer">
+        <img src="images/profile.jpg" alt="David Mutula W.">
+      </div>
+    </div>
+    <div class="about-intro-text">
+      <p class="section-label">Who I Am</p>
+      <h2>Creative <span>Mind</span> Behind Bold Designs</h2>
+      <p>I'm David Mutula W., a passionate Graphic Designer, Front-End Web Developer, and Photo Editor based in Kenya. I blend artistic creativity with technical precision to craft visual experiences that don't just look good — they communicate, connect, and convert.</p>
+      <p>I am the Founder and Creative Director of <strong style="color:var(--orange)">Dadris Designers</strong>, a remote graphic design agency built on the belief that every brand deserves a powerful visual identity. We serve clients across Kenya and beyond, delivering world-class design on tight timelines.</p>
+      <p>With 2.5 years of hands-on industry experience, I've worked with startups, established businesses, and individual creatives — helping them stand out in an increasingly crowded visual world.</p>
+    </div>
+  </section>
+
+  <section class="about-body">
+    <div class="about-grid">
+      <div>
+        <h3 class="about-section-head">My Story</h3>
+        <p>My journey into design began with a genuine curiosity about how visuals shape perception. I trained formally at <strong>Muyex Creatives</strong>, where I built a solid foundation in graphic design principles, color theory, typography, and brand communication.</p>
+        <p>What started as a passion quickly became a profession. I began taking on freelance projects, honing my craft, and eventually founding Dadris Designers — a full-service remote design agency dedicated to delivering premium creative solutions.</p>
+        <p>Over the past 2.5 years, I've expanded my skill set to include front-end web development and photo editing, making me a versatile creative professional capable of handling end-to-end visual projects — from brand strategy to deployment.</p>
+        <p>I believe good design is never accidental. Every color, font, spacing, and layout choice is intentional, purposeful, and rooted in understanding the client's audience and goals.</p>
+      </div>
+      <div>
+        <h3 class="about-section-head">Personal Info</h3>
+        <ul>
+          <li><strong>Full Name:</strong>&nbsp;David Mutula W.</li>
+          <li><strong>Role:</strong>&nbsp;Graphic Designer & Front-End Developer</li>
+          <li><strong>Agency:</strong>&nbsp;Dadris Designers (Founder)</li>
+          <li><strong>Experience:</strong>&nbsp;2.5+ Years</li>
+          <li><strong>Training:</strong>&nbsp;Muyex Creatives</li>
+          <li><strong>Phone:</strong>&nbsp;0745 365 756</li>
+          <li><strong>Email:</strong>&nbsp;dadrisdesigners@gmail.com</li>
+          <li><strong>Work Mode:</strong>&nbsp;Remote / Freelance</li>
+          <li><strong>Availability:</strong>&nbsp;Open to Projects</li>
+        </ul>
+        <br>
+        <h3 class="about-section-head">What Sets Me Apart</h3>
+        <ul>
+          <li>End-to-end creative solutions (design + development)</li>
+          <li>Fast turnaround without sacrificing quality</li>
+          <li>Deep understanding of brand communication</li>
+          <li>Remote-first — available globally</li>
+          <li>Client-focused, results-driven approach</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="about-grid">
+      <div>
+        <h3 class="about-section-head">Dadris Designers</h3>
+        <p>Founded by David Mutula W., <strong>Dadris Designers</strong> is a remote graphic design agency on a mission to make professional design accessible to businesses of all sizes. We understand that visual identity is the first impression your brand makes — and we make sure it's memorable.</p>
+        <p>Our agency specializes in brand identity, digital marketing graphics, web design, and photo editing. We've helped clients across multiple industries craft visual stories that resonate with their target audiences and drive real results.</p>
+        <p>At Dadris Designers, we operate on core values of <em>creativity</em>, <em>reliability</em>, and <em>excellence</em>. Every project we take on is treated with the same dedication and attention to detail.</p>
+      </div>
+      <div>
+        <h3 class="about-section-head">Design Philosophy</h3>
+        <p>Great design solves problems. It communicates complex ideas in simple, elegant ways. I approach every project with a strategy-first mindset: understanding the brand, the audience, and the objective before picking up a single design tool.</p>
+        <p>I draw inspiration from diverse sources — architecture, fashion, street art, technology, and everyday life — to bring fresh, unexpected perspectives to each project. I believe in pushing creative boundaries while staying true to the client's brand voice.</p>
+        <p>My workflow is collaborative and transparent. I keep clients informed at every stage, welcome feedback, and iterate until the result is something we're both genuinely proud of.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills-section">
+    <p class="section-label">Expertise</p>
+    <h2 class="section-title">Skills &amp; Proficiency</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><div class="skill-card-title">Graphic Design</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="95%"></div></div><div class="skill-pct">95%</div></div>
+      <div class="skill-card"><div class="skill-card-title">Adobe Photoshop</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="90%"></div></div><div class="skill-pct">90%</div></div>
+      <div class="skill-card"><div class="skill-card-title">Adobe Illustrator</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="88%"></div></div><div class="skill-pct">88%</div></div>
+      <div class="skill-card"><div class="skill-card-title">Canva Pro</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="95%"></div></div><div class="skill-pct">95%</div></div>
+      <div class="skill-card"><div class="skill-card-title">HTML / CSS</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="85%"></div></div><div class="skill-pct">85%</div></div>
+      <div class="skill-card"><div class="skill-card-title">JavaScript</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="75%"></div></div><div class="skill-pct">75%</div></div>
+      <div class="skill-card"><div class="skill-card-title">Logo & Brand Identity</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="92%"></div></div><div class="skill-pct">92%</div></div>
+      <div class="skill-card"><div class="skill-card-title">Photo Editing & Retouching</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="90%"></div></div><div class="skill-pct">90%</div></div>
+      <div class="skill-card"><div class="skill-card-title">Social Media Design</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="95%"></div></div><div class="skill-pct">95%</div></div>
+      <div class="skill-card"><div class="skill-card-title">UI/UX Design (Figma)</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="78%"></div></div><div class="skill-pct">78%</div></div>
+      <div class="skill-card"><div class="skill-card-title">Print Design</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="88%"></div></div><div class="skill-pct">88%</div></div>
+      <div class="skill-card"><div class="skill-card-title">Typography</div><div class="skill-bar-wrap"><div class="skill-bar" data-width="90%"></div></div><div class="skill-pct">90%</div></div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="edu-section">
+    <p class="section-label">Background</p>
+    <h2 class="section-title">Education &amp; Experience</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-date">2022 – 2023</div>
+        <div class="timeline-title">Graphic Design Training</div>
+        <div class="timeline-sub">Muyex Creatives</div>
+        <div class="timeline-desc">Completed a comprehensive graphic design program covering design principles, color theory, typography, Adobe Creative Suite, brand identity, print design, and digital marketing graphics. Graduated with distinction and immediately began applying skills professionally.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2023 – Present</div>
+        <div class="timeline-title">Founder & Creative Director</div>
+        <div class="timeline-sub">Dadris Designers (Remote Agency)</div>
+        <div class="timeline-desc">Founded and built Dadris Designers from the ground up — a remote graphic design agency serving clients across Kenya and internationally. Oversee all creative output, client relationships, project management, and agency growth.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2023 – Present</div>
+        <div class="timeline-title">Front-End Web Development</div>
+        <div class="timeline-sub">Self-Directed Learning & Professional Practice</div>
+        <div class="timeline-desc">Expanded creative skills into web development through self-directed study and hands-on project work. Proficient in HTML5, CSS3, JavaScript, and responsive design principles. Capable of building attractive, functional websites from design concept to live deployment.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2023 – Present</div>
+        <div class="timeline-title">Freelance Graphic Designer & Photo Editor</div>
+        <div class="timeline-sub">Various Clients — Remote</div>
+        <div class="timeline-desc">Completed 50+ projects across branding, social media design, poster design, banner creation, logo design, and photo editing for clients in various industries including hospitality, events, fashion, retail, and technology.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">DADRIS<span>.</span></div>
+      <div class="footer-links">
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('about')">About</a>
+        <a onclick="showPage('services')">Services</a>
+        <a onclick="showPage('portfolio')">Portfolio</a>
+        <a onclick="showPage('contact')">Contact</a>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 David Mutula W. · Dadris Designers · All rights reserved.</div>
+  </footer>
+</div>
+
+<!-- ==================== SERVICES ==================== -->
+<div id="services" class="page">
+  <section class="services-hero">
+    <p class="section-label">What I Offer</p>
+    <h1>MY <span>SERVICES</span></h1>
+    <p>From concept to final execution — I deliver creative solutions that elevate your brand and drive results. Each service is crafted with intention, precision, and a deep understanding of visual communication.</p>
+  </section>
+
+  <div class="services-grid">
+    <div class="svc-card">
+      <span class="svc-num">01</span>
+      <span class="svc-icon">🎨</span>
+      <div class="svc-title">Graphic Design</div>
+      <div class="svc-desc">Compelling visual communication across all media. From marketing collateral and social media graphics to event materials and advertising campaigns — I create designs that stop the scroll and tell your story.</div>
+      <div class="svc-tags"><span class="svc-tag">Social Media</span><span class="svc-tag">Marketing</span><span class="svc-tag">Events</span><span class="svc-tag">Print</span></div>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">02</span>
+      <span class="svc-icon">🌐</span>
+      <div class="svc-title">Web Design & Development</div>
+      <div class="svc-desc">Beautiful, functional websites built from scratch. I design and develop responsive websites using HTML, CSS, and JavaScript — ensuring your online presence is as impressive as your brand. Mobile-first, fast, and SEO-friendly.</div>
+      <div class="svc-tags"><span class="svc-tag">HTML/CSS</span><span class="svc-tag">JavaScript</span><span class="svc-tag">Responsive</span><span class="svc-tag">UI/UX</span></div>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">03</span>
+      <span class="svc-icon">🔷</span>
+      <div class="svc-title">Logo & Brand Identity</div>
+      <div class="svc-desc">Your logo is the face of your brand. I craft distinctive, timeless logos and complete brand identity systems — including color palettes, typography, and brand guidelines — that make your business instantly recognizable.</div>
+      <div class="svc-tags"><span class="svc-tag">Logo Design</span><span class="svc-tag">Brand Guide</span><span class="svc-tag">Identity</span></div>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">04</span>
+      <span class="svc-icon">📸</span>
+      <div class="svc-title">Photo Editing & Retouching</div>
+      <div class="svc-desc">Professional photo editing that transforms ordinary images into stunning visuals. From background removal and color correction to full creative compositing and retouching — your photos deserve the best treatment.</div>
+      <div class="svc-tags"><span class="svc-tag">Retouching</span><span class="svc-tag">Color Grading</span><span class="svc-tag">Compositing</span></div>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">05</span>
+      <span class="svc-icon">📢</span>
+      <div class="svc-title">Banner & Poster Design</div>
+      <div class="svc-desc">Eye-catching banners and posters for events, promotions, and advertising. Whether digital or print, I create high-impact designs that communicate your message clearly and memorably at first glance.</div>
+      <div class="svc-tags"><span class="svc-tag">Digital Banners</span><span class="svc-tag">Event Posters</span><span class="svc-tag">Flyers</span></div>
+    </div>
+    <div class="svc-card">
+      <span class="svc-num">06</span>
+      <span class="svc-icon">📦</span>
+      <div class="svc-title">Mockup & Packaging Design</div>
+      <div class="svc-desc">Realistic product mockups and packaging designs that showcase your brand in the best light. Perfect for presentations, e-commerce, and marketing materials. From concept to photorealistic mockup in days.</div>
+      <div class="svc-tags"><span class="svc-tag">Mockups</span><span class="svc-tag">Packaging</span><span class="svc-tag">3D Visuals</span></div>
+    </div>
+  </div>
+
+  <section class="process-section">
+    <p class="section-label">How I Work</p>
+    <h2 class="section-title">My Creative Process</h2>
+    <div class="process-steps">
+      <div class="process-step"><div class="process-num">01</div><div class="process-title">Discovery</div><div class="process-desc">Understanding your brand, audience, goals, and vision through a detailed brief.</div></div>
+      <div class="process-step"><div class="process-num">02</div><div class="process-title">Strategy</div><div class="process-desc">Research, plan, and map out the creative direction before any design work begins.</div></div>
+      <div class="process-step"><div class="process-num">03</div><div class="process-title">Design</div><div class="process-desc">Create multiple concept explorations and refine based on your feedback.</div></div>
+      <div class="process-step"><div class="process-num">04</div><div class="process-title">Refine</div><div class="process-desc">Iterations and revisions until the design perfectly aligns with your vision.</div></div>
+      <div class="process-step"><div class="process-num">05</div><div class="process-title">Deliver</div><div class="process-desc">Final files delivered in all required formats, ready for print, web, or any platform.</div></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">DADRIS<span>.</span></div>
+      <div class="footer-links">
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('about')">About</a>
+        <a onclick="showPage('services')">Services</a>
+        <a onclick="showPage('portfolio')">Portfolio</a>
+        <a onclick="showPage('contact')">Contact</a>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 David Mutula W. · Dadris Designers · All rights reserved.</div>
+  </footer>
+</div>
+
+<!-- ==================== PORTFOLIO ==================== -->
+<div id="portfolio" class="page">
+  <div class="portfolio-hero">
+    <p class="section-label">Creative Work</p>
+    <h1>MY <span>PORTFOLIO</span></h1>
+    <p>A curated showcase of selected works spanning graphic design, branding, web design, and photo editing.</p>
+  </div>
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="banners">Banners</button>
+    <button class="filter-btn" data-filter="posters">Posters</button>
+    <button class="filter-btn" data-filter="mockups">Mockups</button>
+    <button class="filter-btn" data-filter="logos">Logos</button>
+  </div>
+  <div class="portfolio-grid" id="portfolioGrid"></div>
+
+  <footer style="background:#050505; border-top:1px solid #111;">
+    <div class="footer-inner">
+      <div class="footer-logo">DADRIS<span>.</span></div>
+      <div class="footer-links">
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('about')">About</a>
+        <a onclick="showPage('services')">Services</a>
+        <a onclick="showPage('portfolio')">Portfolio</a>
+        <a onclick="showPage('contact')">Contact</a>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 David Mutula W. · Dadris Designers · All rights reserved.</div>
+  </footer>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-close" onclick="closeLightbox()">✕ CLOSE</div>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<!-- ==================== CONTACT ==================== -->
+<div id="contact" class="page">
+  <section class="contact-hero">
+    <p class="section-label">Get In Touch</p>
+    <h1>LET'S <span>WORK</span> TOGETHER</h1>
+    <p>Have a project in mind? Looking for a creative partner? I'd love to hear from you. Let's create something extraordinary together.</p>
+  </section>
+
+  <div class="contact-body">
+    <div class="contact-info">
+      <h3>Contact Information</h3>
+      <div class="contact-item">
+        <div class="contact-ico">📞</div>
+        <div class="contact-info-text"><span>Phone / WhatsApp</span><a href="tel:+254745365756">0745 365 756</a></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-ico">✉️</div>
+        <div class="contact-info-text"><span>Email Address</span><a href="mailto:dadrisdesigners@gmail.com">dadrisdesigners@gmail.com</a></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-ico">🏢</div>
+        <div class="contact-info-text"><span>Agency</span><p>Dadris Designers</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-ico">🌍</div>
+        <div class="contact-info-text"><span>Location</span><p>Kenya — Remote Worldwide</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-ico">⏰</div>
+        <div class="contact-info-text"><span>Availability</span><p>Mon–Sat · 8AM – 8PM EAT</p></div>
+      </div>
+      <div class="social-links">
+        <h4>Connect with me</h4>
+        <div class="social-row">
+          <a class="social-btn" href="https://wa.me/254745365756" target="_blank">WhatsApp</a>
+          <a class="social-btn" href="mailto:dadrisdesigners@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap">
+      <h3>Send Me a Message</h3>
+      <div id="contactForm">
+        <div class="form-row">
+          <div class="form-group"><label>Your Name</label><input type="text" id="fname" placeholder="John Doe"></div>
+          <div class="form-group"><label>Your Email</label><input type="email" id="femail" placeholder="john@example.com"></div>
+        </div>
+        <div class="form-group"><label>Phone (Optional)</label><input type="tel" id="fphone" placeholder="+254 7XX XXX XXX"></div>
+        <div class="form-group">
+          <label>Service Needed</label>
+          <select id="fservice">
+            <option value="">Select a service...</option>
+            <option>Graphic Design</option>
+            <option>Web Design & Development</option>
+            <option>Logo & Brand Identity</option>
+            <option>Photo Editing & Retouching</option>
+            <option>Banner & Poster Design</option>
+            <option>Mockup & Packaging Design</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Your Message</label><textarea id="fmessage" rows="5" placeholder="Tell me about your project..."></textarea></div>
+        <button class="form-submit" onclick="submitForm()">Send Message →</button>
+      </div>
+      <div class="form-success" id="formSuccess">✅ Message received! I'll get back to you within 24 hours.</div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">DADRIS<span>.</span></div>
+      <div class="footer-links">
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('about')">About</a>
+        <a onclick="showPage('services')">Services</a>
+        <a onclick="showPage('portfolio')">Portfolio</a>
+        <a onclick="showPage('contact')">Contact</a>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 David Mutula W. · Dadris Designers · All rights reserved.</div>
+  </footer>
+</div>
+
+<!-- WhatsApp Floating Button -->
+<a class="wa-btn" href="https://wa.me/254745365756" target="_blank" title="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
